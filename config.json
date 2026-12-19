@@ -1,0 +1,25 @@
+{
+  "region": "西北B区",
+  "gpu": "GTX 1080 Ti",
+  "machine_id": "",
+  "min_idle": 1,
+  "interval": 5,
+  "min_expand_gb": 0,
+  "log_file": "monitor.log",
+  "source": "market",
+  "authorization": "",
+  "authorization_exp": 0,
+  "notify": {
+    "console": true,
+    "beep": true,
+    "toast": true,
+    "popup": true,
+    "pushplus": false,
+    "pushplus_token": ""
+  },
+  "request": {
+    "timeout": 15,
+    "retries": 3,
+    "proxy": ""
+  }
+}

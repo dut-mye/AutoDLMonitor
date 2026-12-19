@@ -1,0 +1,5 @@
+requests>=2.28
+# 登录时通过浏览器调试协议读取登录态，GUI 登录需要它
+websocket-client>=1.6
+# 可选但推荐：更可靠的 Windows 通知（不装会退化成 PowerShell 气泡）
+winotify>=1.1.0; sys_platform == "win32"
